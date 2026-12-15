@@ -45,7 +45,7 @@ This portfolio presents my technical experience, development skills, professiona
 - [Stonebridge Industrial Contractors](https://stonebridge-industrial-contractors.vercel.app/)
 
 ## Project Structure
-
+```
 .
 ├── index.html
 ├── stylesheet.css
