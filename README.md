@@ -1,17 +1,17 @@
-# Ntokozo Nkala — ICT Portfolio
+ Ntokozo Nkala - ICT Portfolio
 
 A personal portfolio website showcasing my skills, education, certifications, and software development projects.
 
-## Live Demo
+<> Live Demo
 
-<> View Portfolio: https://ntokozo-nkala-ict-portfolio.vercel.app/
+ View Portfolio: https://ntokozo-nkala-ict-portfolio.vercel.app/
 
-## About
+<> About
 
 I am Ntokozo Nkala, a Software Engineer and aspiring Machine Learning Engineer. 
 This portfolio presents my technical experience, development skills, professional education, certifications, and selected projects.
 
-## Features
+<> Features
 
 - Responsive portfolio design
 - Binary-to-English animated introduction
@@ -24,7 +24,7 @@ This portfolio presents my technical experience, development skills, professiona
 - SEO-friendly sitemap and robots configuration
 - Dedicated copyright notice
 
-## Technologies
+<> Technologies
 
 - HTML5
 - CSS3
@@ -34,7 +34,7 @@ This portfolio presents my technical experience, development skills, professiona
 - Google Fonts
 - Vercel
 
-## Featured Projects
+<> Featured Projects
 
 - [Notable Sockwear](https://nn-notable-sockwear.netlify.app/)
 - [Cotton Toil](https://cotton-toil-website.netlify.app/)
