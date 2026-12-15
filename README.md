@@ -4,7 +4,7 @@ A personal portfolio website showcasing my skills, education, certifications, an
 
 <> Live Demo
 
- View Portfolio: https://ntokozo-nkala-ict-portfolio.vercel.app/
+ View Portfolio: https://ntokozo-nkala.github.io/Ntokozo-Nkala-ICT-Portfolio/ 
 
 <> About
 
